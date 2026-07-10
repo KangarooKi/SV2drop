@@ -1,0 +1,25 @@
+{
+  "sample_id": 303,
+  "row_id": 3054,
+  "question": "How many lakes are there inside the red circle?",
+  "options": [
+    "(A) 2",
+    "(B) 4",
+    "(C) 5",
+    "(D) 1"
+  ],
+  "answer": "D",
+  "full_prediction": "A",
+  "v2drop_prediction": "A",
+  "sv2drop_prediction": "D",
+  "layer": 16,
+  "query_top_n": 65,
+  "v2_query_top_hit": 0,
+  "sv_query_top_hit": 1,
+  "roi_token_count": 154,
+  "v2_roi_hit": 1,
+  "sv_roi_hit": 3,
+  "v2_attention_mass": 0.0034905956126749516,
+  "sv_attention_mass": 0.012531012296676636,
+  "figure": "/root/autodl-tmp/RS-V2Drop/outputs/query_retention_cases/zoom/sample303_row3054_query_retention_zoom_L16.png"
+}

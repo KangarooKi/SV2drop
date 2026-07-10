@@ -1,0 +1,23 @@
+{
+  "sample_id": 237,
+  "row_id": 3038,
+  "question": "How many blue sheds are there inside the red circle?",
+  "options": [
+    "(A) 3",
+    "(B) 5",
+    "(C) 2",
+    "(D) 1"
+  ],
+  "answer": "C",
+  "category": "Counting/Regional counting",
+  "full_image": "/root/autodl-tmp/RS-V2Drop/outputs/query_retention_cases/reference_images/sample237_row3038_original_full.jpg",
+  "image2_ready": "/root/autodl-tmp/RS-V2Drop/outputs/query_retention_cases/reference_images/sample237_row3038_original_2000px.jpg",
+  "full_size": [
+    10000,
+    10000
+  ],
+  "small_size": [
+    2000,
+    2000
+  ]
+}

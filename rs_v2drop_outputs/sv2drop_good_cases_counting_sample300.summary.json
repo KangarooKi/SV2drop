@@ -1,0 +1,11 @@
+{
+  "total_n": 300,
+  "v2drop_correct": 120,
+  "sv2drop_correct": 120,
+  "sv_only_correct_total": 13,
+  "v2drop_only_correct_total": 13,
+  "counting_sv_wins": 4,
+  "counting_losses": 0,
+  "focus_sv_wins": 10,
+  "focus_losses": 4
+}

@@ -1,0 +1,10 @@
+torch
+transformers
+accelerate
+datasets
+qwen-vl-utils
+Pillow
+numpy
+matplotlib
+opencv-python
+tqdm

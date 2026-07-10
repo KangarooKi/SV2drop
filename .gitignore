@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local environments and caches
+.venv/
+venv/
+env/
+.cache/
+
+# Models, datasets, and raw large artifacts
+models/
+datasets/
+data/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Generated local workspaces
+outputs/
+
+# Keep selected figures, but skip oversized raw reference image.
+rs_v2drop_outputs/.DS_Store
+rs_v2drop_outputs/reference_images/sample237_row3038_original_full.jpg

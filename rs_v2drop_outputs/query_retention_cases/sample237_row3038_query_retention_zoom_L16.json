@@ -1,0 +1,22 @@
+{
+  "sample_id": 237,
+  "row_id": 3038,
+  "question": "How many blue sheds are there inside the red circle?",
+  "options": [
+    "(A) 3",
+    "(B) 5",
+    "(C) 2",
+    "(D) 1"
+  ],
+  "answer": "C",
+  "full_prediction": "D",
+  "v2drop_prediction": "D",
+  "sv2drop_prediction": "C",
+  "layer": 16,
+  "query_top_n": 65,
+  "v2_query_top_hit": 0,
+  "sv_query_top_hit": 4,
+  "v2_attention_mass": 0.0030774304177612066,
+  "sv_attention_mass": 0.07773073017597198,
+  "figure": "/root/autodl-tmp/RS-V2Drop/outputs/query_retention_cases/zoom/sample237_row3038_query_retention_zoom_L16.png"
+}
